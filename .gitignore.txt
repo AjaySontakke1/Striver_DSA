@@ -1,0 +1,13 @@
+
+# Java compiled files
+*.class
+
+# Metals generated files
+.metals/
+.bloop/
+
+# IDE files
+.vscode/
+*.class
+.metals/
+.bloop/
