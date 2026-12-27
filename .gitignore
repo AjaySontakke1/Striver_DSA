@@ -1,0 +1,22 @@
+# Compiled Java files
+*.class
+
+# Compiled C/C++ files
+*.exe
+*.out
+*.o
+*.obj
+
+# Scala / Metals generated files
+.metals/
+.bloop/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
