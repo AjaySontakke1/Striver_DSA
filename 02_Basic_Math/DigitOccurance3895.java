@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class DigitOccurance {
+public class DigitOccurance3895 {
   int count = 0;
 
   int Count(int[] nums, int Digit) {
@@ -20,7 +20,7 @@ public class DigitOccurance {
 
   public static void main(String[] args) {
     int[] num = { 10, 11, 13, 14, 111 };
-    DigitOccurance dc = new DigitOccurance();
+    DigitOccurance3895 dc = new DigitOccurance3895();
 
     System.out.println(dc.Count(num, 1));
 
